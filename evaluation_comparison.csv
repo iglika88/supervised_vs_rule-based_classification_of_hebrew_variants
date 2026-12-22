@@ -1,0 +1,103 @@
+﻿pair_id,manuscript_pair,gold_reference,gold_word_1,gold_word_2,gold_category,gold_subcategory_1,gold_subcategory_2,gold_subcategories_normalized,classifier_prediction,rule_categories,rule_subcategories,classifier_correct,rule_exact_correct,rule_includes_gold,strict_match,match_status,api_reference,api_aligned_column,api_raw_1,api_raw_2,api_word_1,api_word_2,rule_category_certainties,rule_subcategory_certainties,bereshit_cosine_distance,bereshit_mean_prob_lo,bereshit_decision,rule_subcategory_exact,rule_subcategories_include_gold
+1,B-F,31:27,היין,],Unclassifiable,,,,Unclassifiable,Plus_Minus,,1,0,0,0,matched_editorial_gap,B-F 31:27,2,היין,,היין,,PLUS/MINUS=1,,,,not_candidate,,
+2,B-F,31:28,ב̇ע̊̊ת֟̇ו,ב̊[,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,B-F 31:28,8,ב֯[ע]ת֯ו,ב[,בעתו,ב,UNCLASSIFIABLE=1,,,,not_candidate,,
+3,B-F,31:29,וקלון,ורוש,Lexical,,,,Lexical,Lexical,,1,1,1,1,matched,B-F 31:29,4,וקלון,ורוש,וקלון,ורוש,LEXICAL=1,,0.5890282392501831,8.705163236299995e-05,distance_above_threshold,,
+4,B-F,31:31,[בח]ד̊̊[ו]ת̊̊ו̊̊,בחדותו,Unclassifiable,,,,Unclassifiable,Same,,1,0,0,1,matched,B-F 31:31,13,ב֯ח֯ד֯ו֯ת֯ו֯,בחדותו,בחדותו,בחדותו,SAME=1,,,,not_candidate,,
+5,B-F,31:31,,לעיני,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap_order,B-F 31:31,20,,לעיני,,לעיני,PLUS/MINUS=1,,,,not_candidate,,
+6,B-F,32:3,כי,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,B-F 32:3,3,כי,,כי,,PLUS/MINUS=1,,,,not_candidate,,
+7,B-F,32:4,מה,אל,Lexical,,,,Lexical,,,1,0,0,1,matched,B-F 32:4,8,מה,אל,מה,אל,,,,,not_candidate,,
+8,B-F,32:4,עת,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,B-F 32:4,12,עת,,עת,,PLUS/MINUS=1,,,,not_candidate,,
+9,B-F,32:4,תתחכם,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,B-F 32:4,14,תתחכם,,תתחכם,,PLUS/MINUS=1,,,,not_candidate,,
+10,B-F,32:5,אודם,אדם,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,B-F 32:5,11,אודם,אדם,אודם,אדם,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+11,B-F,32:5,זהב,זהוב,Morphological,Orthographical,,Orthographical,Morphological,Lexical; Morphological,Orthographical; Synonym,1,0,1,1,matched,B-F 32:5,14,זהב,זהוב,זהב,זהוב,MORPHOLOGICAL=0; LEXICAL=1,Orthographical=0; Synonym=0,0.4070106744766235,0.0005076672387076,Synonym,0.0,1.0
+12,B-F,32:5,ובו,בו,Morphological,Coordination,,Coordination,Morphological,Inversion; Morphological,Coordination,1,0,1,0,matched_verse_boundary,B-F 32:6,3,ובו,בו,ובו,בו,INVERSION=1; MORPHOLOGICAL=0,Coordination=0,,,not_candidate,1.0,1.0
+13,B-F,32:7,דבר,[דב]ר̊,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,B-F 32:7,1,דבר,[דבר,דבר,דבר,UNCLASSIFIABLE=1,,,,not_candidate,,
+14,B-F,32:14,חפצי,ח]פצי̊,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,B-F 32:14,16,חפצי,ח]פצי[,חפצי,חפצי,UNCLASSIFIABLE=1,,,,not_candidate,,
+15,B-F,32:17,ימ֟שך,למשך,Morphological,Grammatical,,Grammatical,Morphological,Morphological,Grammatical; Preposition,1,1,1,1,matched,B-F 32:17,7,ימשך,למשך,ימשך,למשך,MORPHOLOGICAL=1,Preposition=1; Grammatical=1,,,not_candidate,0.0,1.0
+16,A-D,7:20,באמת,,Unclassifiable,,,,Plus_Minus,Plus_Minus,,0,0,0,1,matched_gap,A-D 7:20,3,באמת,,באמת,,PLUS/MINUS=1,,,,not_candidate,,
+17,A-D,7:31,אל,אל,Unclassifiable,,,,Morphological,Unclassifiable,,0,1,1,1,matched,A-D 7:31,2,אל,אל,אל,אל,UNCLASSIFIABLE=1,,,,not_candidate,,
+18,A-D,7:31,ותרומת,[ ותרו]מת,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,A-D 7:31,16,ותרומת,[ותר]ו֯מת,ותרומת,ותרומת,UNCLASSIFIABLE=1,,,,not_candidate,,
+19,A-D,8:1,למה,ל̇מ̇ה̊,Unclassifiable,,,,Lexical,Unclassifiable,,0,1,1,1,matched,A-D 8:1,6,למה,ל[מה],למה,למה,UNCLASSIFIABLE=1,,,,not_candidate,,
+20,A-D,8:3,עצ̊,עצים׃,Unclassifiable,,,,Lexical,Morphological,Singular/Plural,0,0,0,0,matched_final_form,A-D 8:3,10,עץ,עצים,עץ,עצים,MORPHOLOGICAL=1,Singular/Plural=1,,,not_candidate,,
+21,A-D,8:14,יש[פט],ישפט,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,A-D 8:14,7,יש[פט],ישפט,ישפט,ישפט,UNCLASSIFIABLE=1,,,,not_candidate,,
+22,A-B,10:22,אלהים,ייי,Lexical,Synonym,,Synonym,Lexical,,,1,0,0,1,matched,A-B 10:22,8,אלהים,ייי,אלהים,ייי,,,,,not_candidate,0.0,0.0
+23,A-B,10:24,ושופט,ומושל,Inversion,,,,Inversion,Morphological,Orthographical,1,0,0,1,matched,A-B 10:24,3,ושופט,ומושל,ושופט,ומושל,MORPHOLOGICAL=0,Orthographical=1,,,not_candidate,,
+24,A-B,10:28,לך,לה,Morphological,Suffix Pron.,,Suffixed Pronoun,Morphological,,,1,0,0,1,matched,A-B 10:28,6,לך,לה֯,לך,לה,,,,,not_candidate,0.0,0.0
+25,A-B,10:28,ט[ע]ם̊,טעם,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,A-B 10:28,7,ט[ע]ם֯,טעם,טעם,טעם,UNCLASSIFIABLE=1,,,,not_candidate,,
+26,A-B,10:28,כ̇י̇ו̇צ̇א̇,כי̊̊ו̊̊צ̊̊[א,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,A-B 10:28,8,כיוצא,כי֯ו֯צ֯[א],כיוצא,כיוצא,UNCLASSIFIABLE=1,,,,not_candidate,,
+27,A-B,10:31,יותר,יתר,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,A-B 10:31,16,יותר,יתר,יותר,יתר,MORPHOLOGICAL=0,Orthographical=0,,,not_candidate,1.0,1.0
+28,A-B,15:8,יזכרוה׃,,Unclassifiable,,,,Unclassifiable,Plus_Minus,,1,0,0,1,matched_gap,A-B 15:8,7,יזכרוה,,יזכרוה,,PLUS/MINUS=1,,,,not_candidate,,
+29,A-B,16:7,המורים,המורדים,Morphological,Orthographical,,Orthographical,Morphological,Lexical,Synonym,1,0,0,1,matched,A-B 16:7,6,המורים,המורדים,המורים,המורדים,LEXICAL=1,Synonym=0,0.2888820171356201,0.0001185294240713,Synonym,0.0,0.0
+30,M-B,40:16,גפות,גפת,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Singular/Plural,1,1,1,1,matched,M-B 40:16,4,גפות,גפת,גפות,גפת,MORPHOLOGICAL=1,Singular/Plural=1,,,not_candidate,0.0,0.0
+31,M-B,40:17,תכן,תכון,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,M-B 40:17,7,ת֯כן,תכון,תכן,תכון,MORPHOLOGICAL=0,Orthographical=0,,,not_candidate,1.0,1.0
+32,M-B,40:19,יעמ]ידו,יעמידו,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,M-B 40:19,3,[יעמ]י֯ד֯ו,יעמידו,יעמידו,יעמידו,UNCLASSIFIABLE=1,,,,not_candidate,,
+33,M-B,40:29,ל]מ̊נ̇ות,למנות,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,M-B 40:29,3,[ל]מ֯נ֯ות,למנות,למנות,למנות,UNCLASSIFIABLE=1,,,,not_candidate,,
+34,M-B,41:1,שקט,שוקט̊̊,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,M-B 41:1,8,שקט,שוקט,שקט,שוקט,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+35,M-B,41:1,עוד,ועוד,Morphological,Coordination,,Coordination,Morphological,Inversion; Morphological,Coordination; Grammatical,1,0,1,1,matched,M-B 41:1,15,עוד,ועוד,עוד,ועוד,INVERSION=1; MORPHOLOGICAL=1,Coordination=1; Grammatical=1,,,not_candidate,0.0,1.0
+36,M-B,41:2,מה,כי,Lexical,,,,Lexical,,,1,0,0,1,matched,M-B 41:2,4,מה,כי,מה,כי,,,,,not_candidate,,
+37,M-B,41:3,ח֯קך,חוקיך,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,M-B 41:3,4,ח֯קך,חוקיך,חקך,חוקיך,MORPHOLOGICAL=0,Orthographical=0,,,not_candidate,1.0,1.0
+38,M-B,41:4,קץ,חלק,Lexical,,,,Lexical,,,1,0,0,1,matched,M-B 41:4,2,ק֯ץ,חלק,קץ,חלק,,,,,not_candidate,,
+39,M-B,41:8,תורת,],Unclassifiable,,,,Unclassifiable,Plus_Minus,,1,0,0,0,matched_editorial_gap,M-B 41:8,5,תורת,,תורת,,PLUS/MINUS=1,,,,not_candidate,,
+40,M-B,41:11,]שם,שם,Unclassifiable,,,,Unclassifiable,Same,,1,0,0,1,matched,M-B 41:11,4,ש֯ם,שם,שם,שם,SAME=1,,,,not_candidate,,
+41,M-B,41:14bc,תעלה,תועלה,Morphological,Orthographical,,Orthographical,Morphological,Lexical; Morphological,Antonym; Orthographical,1,0,1,1,matched,M-B 41:14bc,6,תעלה,תועלה,תעלה,תועלה,MORPHOLOGICAL=0; LEXICAL=1,Orthographical=0; Antonym=0,0.349820613861084,0.0071208323352038,Antonym,0.0,1.0
+42,M-B,42:4ab,שחקי,שחק,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Singular/Plural,1,1,1,1,matched,M-B 42:4ab,2,שחקי,שחק,שחקי,שחק,MORPHOLOGICAL=1,Singular/Plural=1,,,not_candidate,0.0,0.0
+43,M-B,42:11,בת,[ ]◦,Unclassifiable,,,,Unclassifiable,Plus_Minus,,1,0,0,0,matched_editorial_gap,M-B 42:11,3,בת֯,,בת,,PLUS/MINUS=1,,,,not_candidate,,
+44,M-B,42:11cd,,מבוא,Unclassifiable,,,,Plus_Minus,Plus_Minus,,0,0,0,1,matched_gap,M-B 42:11cd,40,,מבוא,,מבוא,PLUS/MINUS=1,,,,not_candidate,,
+45,M-B,42:15,באמר,באומר,Morphological,Grammatical,,Grammatical,Morphological,Morphological,Orthographical,1,1,1,0,matched_supplementary,M-B 42:15,27,באמר,באומר,באמר,באומר,MORPHOLOGICAL=0,Orthographical=1,,,not_candidate,0.0,0.0
+46,M-B,42:16,נגלת[ה ],נגלתה,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,M-B 42:16,5,נגלת֯[ה],נגלתה,נגלתה,נגלתה,UNCLASSIFIABLE=1,,,,not_candidate,,
+47,M-B,42:16,אדני,ייי,Lexical,Synonym,,Synonym,Lexical,Lexical,,1,1,1,1,matched,M-B 42:16,7,אדני,ייי,אדני,ייי,LEXICAL=1,,0.4889709949493408,0.0012705266999546,distance_above_threshold,0.0,0.0
+48,M-B,42:17,קדשי,קדושי,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,M-B 42:17,3,קדשי,קדושי,קדשי,קדושי,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+49,M-B,42:18,כי,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,M-B 42:18,6,כי,,כי,,PLUS/MINUS=1,,,,not_candidate,,
+50,M-B,42:18,[ו]מ̇ביט,,Plus_Minus,,,,Unclassifiable,Unclassifiable,,0,0,0,1,matched_gap,M-B 42:18,11,[ו]מ֯ביט,,ומביט,,UNCLASSIFIABLE=1,,,,not_candidate,,
+51,M-B,42:18,אתיות,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,M-B 42:18,12,אתיות,,אתיות,,PLUS/MINUS=1,,,,not_candidate,,
+52,M-B,42:18,עולם,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,M-B 42:18,13,עולם,,עולם,,PLUS/MINUS=1,,,,not_candidate,,
+53,M-B,42:21,לא,ל̇[א,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,M-B 42:21,8,לא,ל[א,לא,לא,UNCLASSIFIABLE=1,,,,not_candidate,,
+54,M-B,42:25b/43:1a,להביט,ל[ה]ב̊̊[י]ט̊̊,Unclassifiable,,,,Unclassifiable,Same,,1,0,0,0,matched_verse_boundary,M-B 42:25,12,להב֯יט,להביט,להביט,להביט,SAME=1,,,,not_candidate,,
+55,M-B,42:30,,כי,Unclassifiable,,,,Plus_Minus,Plus_Minus,,0,0,0,1,matched_gap_order,M-B 42:30,7,,כי,,כי,PLUS/MINUS=1,,,,not_candidate,,
+56,M-B,44:1,את,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,M-B 44:1,6,את,,את,,PLUS/MINUS=1,,,,not_candidate,,
+57,M-B,44:9,שאין,אין,Morphological,,,,Unclassifiable,,,0,0,0,1,matched,M-B 44:9,3,שאין,אין,שאין,אין,,,,,not_candidate,,
+58,M-B,44:13,וכבודם,וצדקתם,Lexical,,,,Morphological,,,0,0,0,1,matched,M-B 44:13,5,וכבודם,וצדקתם֯,וכבודם,וצדקתם,,,,,not_candidate,,
+59,A-C,3:14,תנתע,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,0,matched_supplementary,A-C 3:14,8,תנתע,,תנתע,,PLUS/MINUS=1,,,,not_candidate,,
+60,A-C,3:15,כחם,וכחורב,Lexical,Synonym,,Synonym,Lexical,,,1,0,0,1,matched,A-C 3:15,5,כחם,וכחורב,כחם,וכחורב,,,,,not_candidate,0.0,0.0
+61,A-C,3:16,בוראו,אל,Lexical,Synonym,,Synonym,Lexical,,,1,0,0,1,matched,A-C 3:16,6,בוראו,אל,בוראו,אל,,,,,not_candidate,0.0,0.0
+62,A-C,3:18,ולפני,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap_order,A-C 3:18,7,ולפני,,ולפני,,PLUS/MINUS=1,,,,not_candidate,,
+63,A-C,3:18,א‍ֵל,,Plus_Minus,,,,Unclassifiable,Plus_Minus,,0,1,1,1,matched_gap_order,A-C 3:18,8,אֵל,,אל,,PLUS/MINUS=1,,,,not_candidate,,
+64,A-C,3:21,תדרוש,תחקור,Lexical,Synonym,,Synonym,Lexical,Inversion; Lexical,Antonym,1,0,1,1,matched,A-C 3:21,4,תדרוש,תחקור,תדרוש,תחקור,INVERSION=1; LEXICAL=1,Antonym=0,0.3043932914733886,0.0276379603892564,Antonym,0.0,0.0
+65,A-C,3:21,תחקור,ת̊ד̊רוש,Lexical,Synonym,,Synonym,Morphological,Unclassifiable,,0,0,0,1,matched,A-C 3:21,8,תחקור,[תד]רוש,תחקור,תדרוש,UNCLASSIFIABLE=1,,,,not_candidate,0.0,0.0
+66,A-C,3:22,במה,באשר,Lexical,Synonym,,Synonym,Lexical,,,1,0,0,1,matched,A-C 3:22,1,במה,באשר,במה,באשר,,,,,not_candidate,0.0,0.0
+67,A-C,4:21,כי,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,A-C 4:21,1,כי,,כי,,PLUS/MINUS=1,,,,not_candidate,,
+68,A-C,4:22,פניך,פנים,Morphological,Suffix Pron.,,Suffixed Pronoun,Morphological,Morphological,Grammatical; Suffixed Pronoun,1,1,1,1,matched,A-C 4:22,3,פניך,פנים,פניך,פנים,MORPHOLOGICAL=1,Suffixed Pronoun=1; Grammatical=1,,,not_candidate,0.0,1.0
+69,A-C,4:23,אל,ואל,Morphological,Coordination,,Coordination,Morphological,Morphological,Coordination,1,1,1,1,matched,A-C 4:23,5,אל,ואל,אל,ואל,MORPHOLOGICAL=0,Coordination=0,,,not_candidate,1.0,1.0
+70,A-C,4:23,תצפין,תקפוץ,Lexical,Synonym,,Synonym,Lexical,Lexical,,1,1,1,1,matched,A-C 4:23,6,תצפין,תקפוץ,תצפין,תקפוץ,LEXICAL=1,,0.4953004121780395,0.0120117887854576,distance_above_threshold,0.0,0.0
+71,A-C,5:4,מאומה,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,A-C 5:4,7,מאומה,,מאומה,,PLUS/MINUS=1,,,,not_candidate,,
+72,A-C,5:10,דעתך,דברך,Lexical,Synonym,,Synonym,Morphological,,,0,0,0,1,matched,A-C 5:10,4,דעתך,דברך,דעתך,דברך,,,,,not_candidate,0.0,0.0
+73,A-C,5:13,בוטא,בוטה,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,A-C 5:13,4,בוטא,בוטה,בוטא,בוטה,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+74,A-C,6:6,שלומך,שלומיך,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Singular/Plural,1,1,1,1,matched,A-C 6:6,2,שלומך,שלומיך,שלומך,שלומיך,MORPHOLOGICAL=1,Singular/Plural=1,,,not_candidate,0.0,0.0
+75,A-C,6:7,לבטח,לבטוח,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,A-C 6:7,8,לבטח,לבטוח,לבטח,לבטוח,MORPHOLOGICAL=0,Orthographical=1,,,not_candidate,1.0,1.0
+76,A-C,6:19,לרב,לרוב,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Determination; Grammatical,1,1,1,1,matched,A-C 6:19,6,לרב,לרוב,לרב,לרוב,MORPHOLOGICAL=0,Determination=1; Grammatical=1,,,not_candidate,0.0,0.0
+77,A-C,7:17,השפיל,השפל,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,A-C 7:17,3,השפיל,השפל,השפיל,השפל,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+78,A-C,7:23,נשים,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,A-C 7:23,8,נשים,,נשים,,PLUS/MINUS=1,,,,not_candidate,,
+79,A-C,7:24,שארם,שאר̊[ם ],Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,A-C 7:24,4,שארם,שאר[ם],שארם,שארם,UNCLASSIFIABLE=1,,,,not_candidate,,
+80,A-C,7:25,הוצא,הוציא,Morphological,Orthographical,,Orthographical,Morphological,Unclassifiable,,1,0,0,1,matched,A-C 7:25,1,הוצא,הוצי[א],הוצא,הוציא,UNCLASSIFIABLE=1,,,,not_candidate,0.0,0.0
+81,B-D,37:4,אל,על,Lexical,,,,Lexical,Lexical,Phonetic Affinity,1,1,1,1,matched,B-D 37:4,5,אל,על,אל,על,LEXICAL=0,Phonetic Affinity=1,,,not_candidate,,
+82,B-D,37:4,ש֟לחן,שחת,Lexical,,,,Lexical,Morphological,Masculine/Feminine,1,0,0,1,matched,B-D 37:4,6,שלחן,שחת,שלחן,שחת,MORPHOLOGICAL=0,Masculine/Feminine=1,,,not_candidate,,
+83,B-D,37:8,צורכו,צרכו,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,B-D 37:8,7,צורכו,צרכו,צורכו,צרכו,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+84,B-D,37:11,ע֟ל,אל,Lexical,,,,Lexical,Inversion; Lexical,Phonetic Affinity,1,0,1,1,matched,B-D 37:11,3,על,אל,על,אל,INVERSION=1; LEXICAL=0,Phonetic Affinity=1,,,not_candidate,,
+85,B-D,37:12,לב֟בו,ב̇לב̇בו̇,Lexical,Synonym,,Synonym,Morphological,,,0,0,0,1,matched,B-D 37:12,12,לבבו,ב֯לבבו,לבבו,בלבבו,,,,,not_candidate,0.0,0.0
+86,B-D,37:15,ע֟תר,העתר,Morphological,Determination,,Determination,Morphological,Morphological,Grammatical,1,1,1,1,matched,B-D 37:15,4,עתר,העתר,עתר,העתר,MORPHOLOGICAL=1,Grammatical=1,,,not_candidate,0.0,0.0
+87,B-D,37:25,איש,אנוש,Lexical,Synonym,,Synonym,Lexical,Lexical,,1,1,1,1,matched,B-D 37:25,2,איש,אנוש,איש,אנוש,LEXICAL=1,,0.527779221534729,0.0025491921696811,distance_above_threshold,0.0,0.0
+88,B-E,33:2,יחכם,,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap,B-E 33:2,2,יחכם,,יחכם,,PLUS/MINUS=1,,,,not_candidate,,
+89,B-11QPsa,51:15,,ענבים,Plus_Minus,,,,Plus_Minus,Plus_Minus,,1,1,1,1,matched_gap_order,B-11QPsa 51:15,5,,ענבים,,ענבים,PLUS/MINUS=1,,,,not_candidate,,
+90,B-11QPsa,51:14/16,ואתפלל,הטיתי,Lexical,,,,Morphological,Lexical,,0,1,1,1,matched,B-11QPsa 51:14/16,1,ואתפלל,הטיתי,ואתפלל,הטיתי,LEXICAL=1,,0.4747617244720459,0.0039493724689236,distance_above_threshold,,
+91,B-11QPsa,51:19,חשקה,חריתי,Lexical,,,,Lexical,Lexical,,1,1,1,1,matched,B-11QPsa 51:19,1,חשקה,חריתי,חשקה,חריתי,LEXICAL=1,,0.7290139198303223,0.0012651104480028,distance_above_threshold,,
+92,B-11QPsa,51:19,פתחה,פתח֯[ה,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,B-11QPsa 51:19,17,פתחה,פת֯ח֯[ה,פתחה,פתחה,UNCLASSIFIABLE=1,,,,not_candidate,,
+93,B-C,36:24,בוחן,יטעם,Lexical,,,,Lexical,Lexical,,1,1,1,1,matched,B-C 36:24,2,בוחן,יטעם,בוחן,יטעם,LEXICAL=1,,0.5301594734191895,0.0060718255699612,distance_above_threshold,,
+94,C-D,7:20,אמת,אמת],Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,C-D 7:20,5,אמת,[אמת,אמת,אמת,UNCLASSIFIABLE=1,,,,not_candidate,,
+95,C-D,7:20,שכיר,שוכר,Morphological,Grammatical,,Grammatical,Lexical,Unclassifiable,,0,0,0,1,matched,C-D 7:20,7,שכיר֯,]ש֯ו֯כ֯ר֯,שכיר,שוכר,UNCLASSIFIABLE=1,,,,not_candidate,0.0,0.0
+96,C-D,7:21,אהוב,חבב,Lexical,Synonym,,Synonym,Lexical,,,1,0,0,1,matched,C-D 7:21,3,אהוב,ח֯בב,אהוב,חבב,,,,,not_candidate,0.0,0.0
+97,C-D,7:21,כנפש,[כנ]פש,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,C-D 7:21,4,כנפש,[כנ]פ֯ש֯,כנפש,כנפש,UNCLASSIFIABLE=1,,,,not_candidate,,
+98,C-D,7:21,חופש,חפש,Morphological,Orthographical,,Orthographical,Morphological,Morphological,Orthographical,1,1,1,1,matched,C-D 7:21,8,חופש,חפש,חופש,חפש,MORPHOLOGICAL=1,Orthographical=1,,,not_candidate,1.0,1.0
+99,C-D,7:23,יסר,[י]סר,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,C-D 7:23,3,יסר,[י]ס֯ר,יסר,יסר,UNCLASSIFIABLE=1,,,,not_candidate,,
+100,C-D,7:25,הוציא,ה[וצא ,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,C-D 7:25,1,הוצי[א],ה֯[וצא,הוציא,הוצא,UNCLASSIFIABLE=1,,,,not_candidate,,
+101,C-D,7:25,עסק,עסק],Unclassifiable,,,,Unclassifiable,Same,,1,0,0,1,matched,C-D 7:25,4,עסק,עסק,עסק,עסק,SAME=1,,,,not_candidate,,
+102,C-D,7:25,ואל,[וא]ל,Unclassifiable,,,,Unclassifiable,Unclassifiable,,1,1,1,1,matched,C-D 7:25,5,ואל,וא]ל֯,ואל,ואל,UNCLASSIFIABLE=1,,,,not_candidate,,
